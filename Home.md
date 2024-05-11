@@ -12,3 +12,6 @@ LaptopPricePredictor is a project focused on utilizing a meticulously cleaned da
 |            | Create weekly plan for the project.                          |
 | Week 2     | Implement base UI for the program.                           |
 | Week 3     | Implement data visualization features of the program.        |
+
+# Project Proposal
+[Future Laptop Price Advisor](https://docs.google.com/document/d/1QPNFLHc_ltWUc1oqQueyFCB5Rgt5miIAYrWkV2bO9B8/edit?usp=sharing)
